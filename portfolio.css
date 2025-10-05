@@ -1,0 +1,241 @@
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px 30px;
+}
+
+
+body{
+    background:linear-gradient(to right, #7D99AA,#66C4FF );
+    font-family: 'Roboto', sans-serif;
+
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: hsl(30, 4%, 11%);
+    padding: 10px 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin-bottom: 20px;
+}
+
+h1{
+    font-family: 'roboto', sans-serif ;
+    font-size: 25px;
+    
+}
+.nav-links {
+    list-style-type: none;
+    display: flex;
+    gap: 1rem;
+
+}
+.nav-links li:last-child {
+    border-right: none;
+}
+.nav-links li a {
+    color: white;
+    padding: 0.8rem 1rem;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+.nav-links li a:hover {
+    background-color: hsl(30, 1%, 60%);
+   /* transform: scale(1.05);
+    transition: 0.3s;*/
+    border-radius: 8px;
+    color: black;
+    font-weight: 600;
+}
+.links {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 0 1.5rem;
+}
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: white;
+    cursor: pointer;
+}
+.name {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #66C4FF;
+    font-family: 'Courier New', Courier, monospace ;
+    margin: 0 0 0 1.5rem;
+    margin: 0;
+    padding: 0 1.5rem;
+    text-align: left;
+}
+
+.content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+.cup{
+    color:white;
+    font-size: 2rem;
+    font-weight: 600;
+    margin: 0.5rem 0;
+}
+.intro{
+    font-size: 1,2rem;
+    margin: 0.5rem 0;
+    color:white;
+}
+button{
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 12px; 
+}
+button:hover {
+    background-color: hsl(208, 42%, 12%);
+    transform: scale(1.05);
+    transition: 0.3s;
+    font-weight: bold;
+}
+img {
+    height: auto;
+    border-radius: 5px;
+    margin-right: 15px;
+    margin-left: 15px;
+}
+.action-btn{
+    background-color: hsl(218, 83%, 28%);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 12px;
+
+}
+
+  .grid-container {                                                
+    display: grid;
+    grid-template-columns:  1fr 1fr 1fr 1fr;
+    gap: 1rem;
+    padding: 1rem;
+    
+  } 
+    .grid-item {
+     background: hsl(218, 83%, 25%);
+    color: white;
+    padding: 1rem;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: 600;
+    transition: all 0.3s ease;
+        cursor: pointer;
+    }
+    .grid-item:hover {
+        background-color: hsl(208, 52%, 12%);
+        transform: scale(1.05);
+        transition: 0.3s;
+        font-weight: bold;
+    }
+    h2{
+        color:black;
+        font-family: 'Roboto', sans-serif;
+        font-size: 1.5rem;
+        padding: 1rem;
+        font-weight: 600;
+        /*text-align: center;*/
+        margin-bottom:1rem ;
+    }
+    .lit{
+        font-size: 1.1rem;
+        margin: 1.5rem ;
+        /*text-align: center;*/
+        color:white;
+    }
+    
+    .projects{
+        margin: 2rem 0;
+        padding: 1rem;
+        /*background-color: hsl(48, 19%, 29%);
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);*/
+    }   
+    .projects ul{
+        list-style-type: none;
+        padding: 0;
+        /*text-align: center;*/
+    }
+    .projects ul li a{
+        text-decoration: none;
+        font-size: 1.1rem;
+        color: white;
+        transition: all 0.3s ease;
+        display: block;
+    }
+    .projects ul li a:hover{
+        color: hsl(208, 42%, 12%);
+        font-weight: bold;
+       /* transform: scale(1.05);
+        transition: 0.3s;*/
+    }
+    
+    .contact form{
+        display: flex;
+       /* flex-direction: column;
+        align-items: center;*/
+        gap: 1rem;
+        margin-top: 1rem;
+        padding: 1rem;
+    }
+    .contact input, .contact textarea{
+        padding:0.8rem;
+        border: 1px soilid #ddd;
+        border-radius: 8px;
+        font-size: 1rem;
+
+    }
+    .contact button{
+        background-color: hsl(218, 83%, 25%);
+        color: white;
+        border: none;
+        padding: 0.8rem;
+        text-decoration: none;
+        transition: all 0.3s ease;
+    }
+    .contact button:hover{
+        background-color: hsl(208, 42%, 12%);
+        transform: scale(1.05);
+    }
+
+
+
+    @media (max-width: 768px) {
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        background: hsl(48, 19%, 29%);
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        padding: 1rem;
+    }
+}
